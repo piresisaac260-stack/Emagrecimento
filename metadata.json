@@ -1,0 +1,7 @@
+{
+  "name": "KetoFlow Brasil",
+  "description": "Acompanhamento inteligente para iniciantes na dieta cetogênica com análise de imagens e receitas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
